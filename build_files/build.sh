@@ -16,6 +16,7 @@ dnf5 install -y \
     tmux \
     kitty \
     incus \
+    incus-agent \
     incus-tools \
     qemu-img \
     qemu-kvm \
