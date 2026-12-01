@@ -17,6 +17,7 @@ dnf5 install -y \
     kitty \
     incus \
     incus-tools \
+    qemu-img \
     qemu-kvm \
     edk2-ovmf
 
